@@ -1,0 +1,1 @@
+from gdo.payment_bank.module_payment_bank import module_payment_bank
