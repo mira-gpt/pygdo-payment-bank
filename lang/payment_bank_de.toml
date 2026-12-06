@@ -1,1 +1,5 @@
 module_payment_bank = "Banküberweisung"
+cfg_pay_bank_owner_de = "Kontoinhaber (Deutschland)"
+cfg_pay_bank_iban_de = "IBAN (Deutschland)"
+cfg_pay_bank_bic_de = "BIC (Deutschland, optional)"
+cfg_pay_bank_bank_de = "Bankname (Deutschland, optional)"

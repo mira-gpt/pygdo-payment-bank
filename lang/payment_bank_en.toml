@@ -1,1 +1,5 @@
 module_payment_bank = "Bank transfer"
+cfg_pay_bank_owner_de = "Account holder (Germany)"
+cfg_pay_bank_iban_de = "IBAN (Germany)"
+cfg_pay_bank_bic_de = "BIC (Germany, optional)"
+cfg_pay_bank_bank_de = "Bank name (Germany, optional)"
